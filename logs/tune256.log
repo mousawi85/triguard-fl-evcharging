@@ -1,0 +1,8 @@
+r30e1+ft+bs256 global {'Caltech-CA1': 0.3088, 'Caltech-CA2': 0.3364, 'Caltech-SW': 0.505, 'JPL': 0.2366, 'Office': 0.4683} avg 0.371
+r30e1+ft+bs256 ft {'Caltech-CA1': 0.269, 'Caltech-CA2': 0.3101, 'Caltech-SW': 0.4621, 'JPL': 0.1533, 'Office': 0.4024} avg 0.3194
+r40e2+ft+bs256 global {'Caltech-CA1': 0.3139, 'Caltech-CA2': 0.3263, 'Caltech-SW': 0.5031, 'JPL': 0.2272, 'Office': 0.4627} avg 0.3666
+r40e2+ft+bs256 ft {'Caltech-CA1': 0.2679, 'Caltech-CA2': 0.2914, 'Caltech-SW': 0.45, 'JPL': 0.1453, 'Office': 0.3901} avg 0.3089
+r40e2lr1+ft+bs256 global {'Caltech-CA1': 0.3035, 'Caltech-CA2': 0.3366, 'Caltech-SW': 0.5091, 'JPL': 0.2457, 'Office': 0.4912} avg 0.3772
+r40e2lr1+ft+bs256 ft {'Caltech-CA1': 0.276, 'Caltech-CA2': 0.3074, 'Caltech-SW': 0.4687, 'JPL': 0.1545, 'Office': 0.4075} avg 0.3228
+r60e3lr1+ft+bs256 global {'Caltech-CA1': 0.294, 'Caltech-CA2': 0.3211, 'Caltech-SW': 0.5053, 'JPL': 0.2352, 'Office': 0.4693} avg 0.365
+r60e3lr1+ft+bs256 ft {'Caltech-CA1': 0.2768, 'Caltech-CA2': 0.295, 'Caltech-SW': 0.4706, 'JPL': 0.1501, 'Office': 0.4039} avg 0.3193

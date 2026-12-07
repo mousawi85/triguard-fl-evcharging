@@ -1,0 +1,3 @@
+dpattacker median_signflip_dpatt_s0 {"glob": {"clean": 0.5504, "pgd@0.05": 0.7923}, "pers": {"clean": 0.3696, "pgd@0.05": 0.5704}}
+dpattacker median_signflip_dpatt_s1 {"glob": {"clean": 0.4616, "pgd@0.05": 0.6428}, "pers": {"clean": 0.3701, "pgd@0.05": 0.6031}}
+dpattacker median_signflip_dpatt_s2 {"glob": {"clean": 0.506, "pgd@0.05": 0.7177}, "pers": {"clean": 0.3781, "pgd@0.05": 0.5963}}

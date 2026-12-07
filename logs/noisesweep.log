@@ -1,0 +1,15 @@
+noisesweep median_signflip_sig0.0_s0 {"glob": {"clean": 0.4032, "pgd@0.05": 0.7717}, "pers": {"clean": 0.3304, "pgd@0.05": 0.663}}
+noisesweep median_signflip_sig0.5_s0 {"glob": {"clean": 0.8937, "pgd@0.05": 1.217}, "pers": {"clean": 0.4104, "pgd@0.05": 0.6227}}
+noisesweep median_signflip_sig1.0_s0 {"glob": {"clean": 1.7639, "pgd@0.05": 2.2661}, "pers": {"clean": 0.475, "pgd@0.05": 0.6956}}
+noisesweep median_signflip_sig2.0_s0 {"glob": {"clean": 1.1026, "pgd@0.05": 1.6869}, "pers": {"clean": 0.5166, "pgd@0.05": 0.7169}}
+noisesweep median_signflip_sig4.0_s0 {"glob": {"clean": 0.9419, "pgd@0.05": 0.987}, "pers": {"clean": 0.5688, "pgd@0.05": 0.6893}}
+noisesweep median_signflip_sig0.0_s2 {"glob": {"clean": 0.3809, "pgd@0.05": 0.7241}, "pers": {"clean": 0.3264, "pgd@0.05": 0.6385}}
+noisesweep median_signflip_sig0.0_s1 {"glob": {"clean": 0.3918, "pgd@0.05": 0.7077}, "pers": {"clean": 0.3369, "pgd@0.05": 0.6653}}
+noisesweep median_signflip_sig0.5_s2 {"glob": {"clean": 0.5687, "pgd@0.05": 0.7978}, "pers": {"clean": 0.3806, "pgd@0.05": 0.5946}}
+noisesweep median_signflip_sig0.5_s1 {"glob": {"clean": 0.7217, "pgd@0.05": 1.1131}, "pers": {"clean": 0.3717, "pgd@0.05": 0.6616}}
+noisesweep median_signflip_sig1.0_s2 {"glob": {"clean": 0.7079, "pgd@0.05": 0.9208}, "pers": {"clean": 0.4635, "pgd@0.05": 0.6507}}
+noisesweep median_signflip_sig1.0_s1 {"glob": {"clean": 0.9796, "pgd@0.05": 1.3073}, "pers": {"clean": 0.4063, "pgd@0.05": 0.6093}}
+noisesweep median_signflip_sig2.0_s2 {"glob": {"clean": 0.869, "pgd@0.05": 0.9722}, "pers": {"clean": 0.5145, "pgd@0.05": 0.6797}}
+noisesweep median_signflip_sig2.0_s1 {"glob": {"clean": 0.9287, "pgd@0.05": 1.3588}, "pers": {"clean": 0.4586, "pgd@0.05": 0.6775}}
+noisesweep median_signflip_sig4.0_s2 {"glob": {"clean": 0.9099, "pgd@0.05": 1.0501}, "pers": {"clean": 0.5886, "pgd@0.05": 0.7019}}
+noisesweep median_signflip_sig4.0_s1 {"glob": {"clean": 0.9116, "pgd@0.05": 1.0247}, "pers": {"clean": 0.5199, "pgd@0.05": 0.6508}}

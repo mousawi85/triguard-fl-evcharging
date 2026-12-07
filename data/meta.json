@@ -1,0 +1,47 @@
+{
+ "Caltech-CA1": {
+  "start": "2018-11-01 00:00:00",
+  "end": "2020-02-29 23:00:00",
+  "hours": 11664,
+  "total_kWh": 125009.3,
+  "mean_kWh_h": 10.718,
+  "max_kWh_h": 94.44,
+  "longest_zero_days": 5
+ },
+ "Caltech-CA2": {
+  "start": "2018-11-25 00:00:00",
+  "end": "2020-02-29 23:00:00",
+  "hours": 11088,
+  "total_kWh": 129588.7,
+  "mean_kWh_h": 11.687,
+  "max_kWh_h": 94.51,
+  "longest_zero_days": 9
+ },
+ "Caltech-SW": {
+  "start": "2019-03-30 00:00:00",
+  "end": "2020-02-29 23:00:00",
+  "hours": 8088,
+  "total_kWh": 20783.9,
+  "mean_kWh_h": 2.57,
+  "max_kWh_h": 19.78,
+  "longest_zero_days": 9
+ },
+ "JPL": {
+  "start": "2018-11-01 00:00:00",
+  "end": "2020-02-29 23:00:00",
+  "hours": 11664,
+  "total_kWh": 325179.7,
+  "mean_kWh_h": 27.879,
+  "max_kWh_h": 156.48,
+  "longest_zero_days": 5
+ },
+ "Office": {
+  "start": "2019-03-25 00:00:00",
+  "end": "2020-02-29 23:00:00",
+  "hours": 8208,
+  "total_kWh": 17203.8,
+  "mean_kWh_h": 2.096,
+  "max_kWh_h": 34.48,
+  "longest_zero_days": 18
+ }
+}
